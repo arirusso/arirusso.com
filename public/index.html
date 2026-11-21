@@ -11,18 +11,131 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Person",
- "name": "Ari Russo",
- "alternateName": "Russo",
- "url": "https://arirusso.com/",
- "description": "Musician, video artist and software engineer based in Brooklyn, New York.",
- "sameAs": [
-  "https://open.spotify.com/artist/755wzhoZtsOgq7ij3Krv6r",
-  "https://soundcloud.com/arirusso",
-  "https://www.instagram.com/special_access/",
-  "https://www.discogs.com/artist/526858-Ari-Russo",
-  "https://github.com/arirusso",
-  "https://www.linkedin.com/in/arirusso"
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://arirusso.com/#person",
+   "name": "Ari Russo",
+   "alternateName": "Russo",
+   "url": "https://arirusso.com/",
+   "description": "Musician, video artist and software engineer based in Brooklyn, New York.",
+   "sameAs": [
+    "https://www.instagram.com/special_access/",
+    "https://github.com/arirusso",
+    "https://www.linkedin.com/in/arirusso"
+   ]
+  },
+  {
+   "@type": "MusicGroup",
+   "@id": "https://arirusso.com/#russo",
+   "name": "Russo",
+   "url": "https://arirusso.com/",
+   "member": {
+    "@id": "https://arirusso.com/#person"
+   },
+   "sameAs": [
+    "https://open.spotify.com/artist/755wzhoZtsOgq7ij3Krv6r",
+    "https://soundcloud.com/arirusso",
+    "https://www.discogs.com/artist/526858-Ari-Russo"
+   ],
+   "album": [
+    {
+     "@type": "MusicAlbum",
+     "name": "Crystal Mall",
+     "byArtist": {
+      "@id": "https://arirusso.com/#russo"
+     },
+     "datePublished": "2025",
+     "image": "https://arirusso.com/img/crystal-mall.jpg",
+     "sameAs": "https://open.spotify.com/album/1hq3ZgNgQiMrkHlDU3u0ex",
+     "albumRelease": {
+      "@type": "MusicRelease",
+      "name": "Crystal Mall",
+      "recordLabel": {
+       "@type": "Organization",
+       "name": "Valcrond Video"
+      }
+     },
+     "albumReleaseType": "https://schema.org/SingleRelease",
+     "contributor": {
+      "@type": "MusicGroup",
+      "name": "Torn Hawk"
+     }
+    },
+    {
+     "@type": "MusicAlbum",
+     "name": "Blank Bloom",
+     "byArtist": {
+      "@id": "https://arirusso.com/#russo"
+     },
+     "datePublished": "2022",
+     "image": "https://arirusso.com/img/blank-bloom.jpg",
+     "sameAs": "https://open.spotify.com/album/02jTqjrdqzmBkKX5WKoWR5",
+     "albumRelease": {
+      "@type": "MusicRelease",
+      "name": "Blank Bloom",
+      "recordLabel": {
+       "@type": "Organization",
+       "name": "Valcrond Video"
+      }
+     },
+     "albumReleaseType": "https://schema.org/AlbumRelease"
+    },
+    {
+     "@type": "MusicAlbum",
+     "name": "Pressure Palace",
+     "byArtist": {
+      "@id": "https://arirusso.com/#russo"
+     },
+     "datePublished": "2015",
+     "image": "https://arirusso.com/img/pressure-palace.jpg",
+     "sameAs": "https://open.spotify.com/album/2Kwy6s1fhQTtcSGLfQNqI8",
+     "albumRelease": {
+      "@type": "MusicRelease",
+      "name": "Pressure Palace",
+      "recordLabel": {
+       "@type": "Organization",
+       "name": "New Ancestors"
+      }
+     },
+     "albumReleaseType": "https://schema.org/SingleRelease"
+    },
+    {
+     "@type": "MusicAlbum",
+     "name": "Wild Metals",
+     "byArtist": {
+      "@id": "https://arirusso.com/#russo"
+     },
+     "datePublished": "2014",
+     "image": "https://arirusso.com/img/wild-metals.jpg",
+     "sameAs": "https://soundcloud.com/dazedandconfused/sets/russo-wild-metals",
+     "albumRelease": {
+      "@type": "MusicRelease",
+      "name": "Wild Metals",
+      "recordLabel": {
+       "@type": "Organization",
+       "name": "Valcrond Video"
+      }
+     },
+     "albumReleaseType": "https://schema.org/EPRelease"
+    },
+    {
+     "@type": "MusicAlbum",
+     "name": "2",
+     "byArtist": {
+      "@id": "https://arirusso.com/#russo"
+     },
+     "datePublished": "2003",
+     "image": "https://arirusso.com/img/2.jpg",
+     "sameAs": "https://soundcloud.com/arirusso/sets/russo-2",
+     "albumRelease": {
+      "@type": "MusicRelease",
+      "name": "2",
+      "musicReleaseFormat": "https://schema.org/CDFormat"
+     }
+    }
+   ]
+  }
  ]
 }
 </script>
@@ -75,27 +188,27 @@ p.colophon a { text-decoration: underline; }
 <h2>Selected Works</h2>
 
 <div class="work">
-<a href="https://open.spotify.com/album/1hq3ZgNgQiMrkHlDU3u0ex"><img src="img/crystal-mall.jpg" alt="Crystal Mall cover" width="240" height="240" /></a>
+<a href="https://open.spotify.com/album/1hq3ZgNgQiMrkHlDU3u0ex"><img src="img/crystal-mall.jpg" alt="Crystal Mall by Russo (cover art)" width="240" height="240" /></a>
 <p><a href="https://open.spotify.com/album/1hq3ZgNgQiMrkHlDU3u0ex"><em>Crystal Mall</em> <span class="light">(ft. Torn Hawk)</span>, 2025<br />Single, <span class="light">Valcrond Video</span></a></p>
 </div>
 
 <div class="work">
-<a href="https://open.spotify.com/album/02jTqjrdqzmBkKX5WKoWR5"><img src="img/blank-bloom.jpg" alt="Blank Bloom cover" width="240" height="240" /></a>
+<a href="https://open.spotify.com/album/02jTqjrdqzmBkKX5WKoWR5"><img src="img/blank-bloom.jpg" alt="Blank Bloom by Russo (cover art)" width="240" height="240" /></a>
 <p><a href="https://open.spotify.com/album/02jTqjrdqzmBkKX5WKoWR5"><em>Blank Bloom</em>, 2022<br />LP, <span class="light">Valcrond Video</span></a></p>
 </div>
 
 <div class="work">
-<a href="https://open.spotify.com/album/2Kwy6s1fhQTtcSGLfQNqI8"><img src="img/pressure-palace.jpg" alt="Pressure Palace cover" width="240" height="240" /></a>
+<a href="https://open.spotify.com/album/2Kwy6s1fhQTtcSGLfQNqI8"><img src="img/pressure-palace.jpg" alt="Pressure Palace by Russo (cover art)" width="240" height="240" /></a>
 <p><a href="https://open.spotify.com/album/2Kwy6s1fhQTtcSGLfQNqI8"><em>Pressure Palace</em>, 2015<br />Single, <span class="light">New Ancestors</span></a></p>
 </div>
 
 <div class="work">
-<a href="https://soundcloud.com/dazedandconfused/sets/russo-wild-metals"><img src="img/wild-metals.jpg" alt="Wild Metals cover" width="240" height="240" /></a>
+<a href="https://soundcloud.com/dazedandconfused/sets/russo-wild-metals"><img src="img/wild-metals.jpg" alt="Wild Metals by Russo (cover art)" width="240" height="240" /></a>
 <p><a href="https://soundcloud.com/dazedandconfused/sets/russo-wild-metals"><em>Wild Metals</em>, 2014<br />EP, <span class="light">Valcrond Video</span></a></p>
 </div>
 
 <div class="work">
-<a href="https://soundcloud.com/arirusso/sets/russo-2"><img src="img/2.jpg" alt="2 cover" width="240" height="240" /></a>
+<a href="https://soundcloud.com/arirusso/sets/russo-2"><img src="img/2.jpg" alt="2 by Russo (cover art)" width="240" height="240" /></a>
 <p><a href="https://soundcloud.com/arirusso/sets/russo-2"><em>2</em>, 2003<br />CDr, <span class="light">Self-released</span></a></p>
 </div>
 
